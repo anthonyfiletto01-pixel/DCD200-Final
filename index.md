@@ -1,7 +1,7 @@
 # Github Markdown project 
 ## The main use of this is to write google docs but in a more professional way as well as a more tech style.
 https://wg.criticalcodestudies.com/index.php?p=/discussion/226/markdown-a-lightweight-markup-language-2004#:~:text=Markdown%20is%20a,X%20and%20Linux. 
-
+The thing that was most challenging was to find good evidence for the questions but aside from that it was easy.
 
 # Reflection on soundscapes
 ## The use for this was to record sounds 
