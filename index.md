@@ -14,12 +14,12 @@ https://soundcloud.com/anthony-filetto-969228822/filetto-export-9-23-1
 ## This is the upgrade from the soundscapes as now there are actual videos 
 https://studio.youtube.com/video/LQiXpxAR8Ac/edit 
 The hardest part of the project was most definitely trying to record and get it on the assignment which was hard enough to do but thing I learned from it was that 
-
+One thing I reflected on is that I should have been more prepared for this on getting the stuff on time as well ass having all the stuff
 # Circut project
 <img width="4284" height="5712" alt="image" src="https://github.com/user-attachments/assets/f7f0c440-d5b3-4fab-b557-ab66300152fc" />
-
-
-
+the main use i found when doing this was using code in order to make lights and other actions appear 
+The main thing I did was do a lamp by using a cup to and cutting it open 
+The big problem I had was ironically not the coding it was easy it was the fact of the matter of it did not show up until later and I barely had any of the stuff 
 
 
 # Embroidery project
