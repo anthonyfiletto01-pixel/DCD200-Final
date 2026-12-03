@@ -16,6 +16,7 @@ https://studio.youtube.com/video/LQiXpxAR8Ac/edit
 The hardest part of the project was most definitely trying to record and get it on the assignment which was hard enough to do but thing I learned from it was that 
 
 # Circut project
+<img width="4284" height="5712" alt="image" src="https://github.com/user-attachments/assets/f7f0c440-d5b3-4fab-b557-ab66300152fc" />
 
 
 
