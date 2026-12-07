@@ -1,10 +1,7 @@
- ## The main use of this is to write google docs but in a more professional way as well as a more tech style.
-
-
-
-"https://wg.criticalcodestudies.com/index.php?p=/discussion/226/markdown-a-lightweight-markup-language-2004#:~:text=Markdown%20is%20a,X%20and%20Linux."
+# Reflection on Markdown #
+## The main use of this is to write google docs but in a more professional way as well as a more tech style.
 The thing that was most challenging was to find good evidence for the questions but aside from that it was easy.
-
+overall I wish I would learned more about because I thought I knew it all which I did not know it all
 # Reflection on soundscapes
 ## The use for this was to record sounds 
 The main thing I learned was how to record and edit sounds
@@ -23,7 +20,7 @@ One thing I reflected on is that I should have been more prepared for this on ge
 the main use i found when doing this was using code in order to make lights and other actions appear 
 The main thing I did was do a lamp by using a cup to and cutting it open 
 The big problem I had was ironically not the coding it was easy it was the fact of the matter of it did not show up until later and I barely had any of the stuff 
-
+<img width="440" height="500" alt="c15efada-15d5-4e32-902f-f6c0926a1133" src="https://github.com/user-attachments/assets/b07fb787-5cb2-4d1f-9344-cbc686614e02" />
 
 # Embroidery project
 The main thing I Learned in this project was how different embroidery was different than normal sewing 
